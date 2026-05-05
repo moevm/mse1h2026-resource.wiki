@@ -9,7 +9,7 @@
 ###  Работа с системой
 - [Быстрый старт](Быстрый-старт)
 - [Демо-приложение для тестирования](https://github.com/moevm/mse1h2026-resource/wiki/Демо‐приложение-для-тестирования)
-- [API-эндпоинты](https://github.com/moevm/mse1h2026-resource/wiki/API-эндпоинты)
+- [API-эндпоинты](https://github.com/moevm/mse1h2026-resource/wiki/API‐эндпоинты)
 - [Создание маппингов](Создание-маппингов)
 
 ---
