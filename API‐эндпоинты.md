@@ -70,8 +70,3 @@
 - `POST` — создать edge preset.
 - `PUT /{preset_id}` — обновить edge preset.
 - `DELETE /{preset_id}` — удалить edge preset.
-
-### Mocker (`/api/v1/mocker`)
-
-- `POST /run-full` — запуск `python -m mocker.run --full --url http://localhost:8000`.
-- `POST /create-mappings` — запуск `python -m mocker.create_mappings --url http://localhost:8000`.
